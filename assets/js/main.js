@@ -40,6 +40,9 @@ const CONTACT_WHATSAPP = ""; // formato internacional, só dígitos
   /* ── botão de animação ─────────────────────────────────── */
   const motionBtn = $("#motion");
   if (motionBtn) {
+    const label = $(".motion-label", motionBtn);
+    if (label) label.textContent = motion ? "motion: on" : "motion: off";
+
     motionBtn.setAttribute("aria-pressed", String(motion));
     motionBtn.setAttribute(
       "aria-label",
