@@ -1,0 +1,130 @@
+{
+  "name": "Diego Belarmino",
+  "handle": "diegobelarmino",
+  "role": "Senior Full Stack Engineer & Systems Analyst",
+  "tagline": "Do banco ao Nginx.",
+  "location": "Catanduva, SP · remoto",
+  "since": 2015,
+  "headline": [
+    "Engenheiro full stack e analista de sistemas.",
+    "10+ anos de código em produção.",
+    "Fundador da Actus Sistemas."
+  ],
+  "roles": [
+    "construo automações com agentes de IA",
+    "administro VPS Linux do banco ao Nginx",
+    "desenho APIs, bancos e integrações",
+    "entrego software para o setor público"
+  ],
+  "stats": [
+    { "value": 10, "suffix": "+", "label": "anos de código" },
+    { "value": 4, "suffix": "", "label": "certificações em 2026" },
+    { "value": 4, "suffix": "", "label": "projetos públicos" },
+    { "value": 1, "suffix": "", "label": "empresa fundada" }
+  ],
+  "about": [
+    "Desenvolvedor e analista de sistemas com mais de 10 anos de código em produção. Hoje atuo na área de Tecnologia da Informação da Prefeitura Municipal de Catanduva e sou fundador da Actus Sistemas, onde entrego software sob medida para organizações públicas e privadas.",
+    "Meu território é a stack que resolve problema de verdade: Python e Flask no backend, MySQL no dado, Linux e VPS no deploy. Nos últimos anos somei automação de processos com n8n e agentes de IA — sistemas que integram, decidem e reduzem trabalho manual.",
+    "Aprendi a operar a coisa inteira: modelar o dado, escrever a aplicação, subir o servidor e manter de pé."
+  ],
+  "stack": [
+    {
+      "layer": "FUNDAÇÃO",
+      "items": ["Python", "TypeScript", "Node.js", "SQL", "Git"]
+    },
+    {
+      "layer": "BACKEND",
+      "items": ["Flask", "APIs REST", "Autenticação", "Integrações"]
+    },
+    {
+      "layer": "DADOS",
+      "items": ["MySQL", "Modelagem", "Pandas", "Matplotlib"]
+    },
+    {
+      "layer": "INFRA & DEVOPS",
+      "items": ["Linux", "VPS", "Nginx", "Deploy", "GitHub Actions"]
+    },
+    {
+      "layer": "IA & AUTOMAÇÃO",
+      "items": ["n8n", "Agentes de IA", "Azure AI", "Workflows"]
+    },
+    {
+      "layer": "FRONT-END",
+      "items": ["Next.js", "React", "HTML/CSS", "Design System"]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "actus-api",
+      "index": "01",
+      "title": "Actus API",
+      "subtitle": "motor de WhatsApp",
+      "description": "Engine provider-agnostic de WhatsApp: sessões que ficam online, envio confiável e ferramentas de teste. Monorepo com quatro pacotes — core, envio, mock e foto de perfil.",
+      "tags": ["Node.js", "Monorepo", "WhatsApp"],
+      "status": "em desenvolvimento",
+      "url": "https://github.com/diegobelarmino/actus-api"
+    },
+    {
+      "slug": "inspecao",
+      "index": "02",
+      "title": "inspecao",
+      "subtitle": "biblioteca Python",
+      "description": "Inspeção de peças com regras declarativas, caixas de capacidade fixa e relatório de reprovação. Zero dependências, 100% testada, publicada no PyPI.",
+      "tags": ["Python", "PyPI", "Open source"],
+      "status": "publicado · v0.1.0",
+      "url": "https://github.com/diegobelarmino/inspecao"
+    },
+    {
+      "slug": "trabalho-unifecaf",
+      "index": "03",
+      "title": "Qualidade",
+      "subtitle": "aplicação web",
+      "description": "Gestão de qualidade e armazenamento de peças: cadastro, inspeção e painel de relatório por motivo de reprovação, com autenticação e MySQL por trás.",
+      "tags": ["Flask", "MySQL", "Web"],
+      "status": "concluído",
+      "url": "https://github.com/diegobelarmino/trabalho-unifecaf"
+    },
+    {
+      "slug": "estatistica-para-devs",
+      "index": "04",
+      "title": "Estatística",
+      "subtitle": "análise de dados",
+      "description": "Desafio de estatística para devs: tratamento de faturamento com Pandas e visualizações com Matplotlib sobre dados reais.",
+      "tags": ["Pandas", "Matplotlib", "Notebook"],
+      "status": "concluído",
+      "url": "https://github.com/diegobelarmino/estatistica-para-devs"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "AI-900 · Fundamentos de IA no Azure",
+      "issuer": "Fundação Bradesco · Microsoft",
+      "date": "dez 2026",
+      "code": "14ED2CEF-2EC8-4BC2-BFAF-1D1BAD388186"
+    },
+    {
+      "title": "Oracle for Devs",
+      "issuer": "Rocketseat",
+      "date": "dez 2026",
+      "code": "740673f5-f3d2-44ba-8688-9361921ab8b4"
+    },
+    {
+      "title": "Cibersegurança",
+      "issuer": "Rocketseat",
+      "date": "dez 2026",
+      "code": "f87eaebd-15d5-4afa-83df-f45713168060"
+    },
+    {
+      "title": "Agentes de IA com n8n",
+      "issuer": "Rocketseat",
+      "date": "nov 2026",
+      "code": "473a796f-31ad-45f0-88bd-f31f591dfbe2"
+    }
+  ],
+  "contact": {
+    "email": "",
+    "github": "https://github.com/diegobelarmino",
+    "linkedin": "",
+    "note": "Preencha email e linkedin em assets/data/profile.json"
+  }
+}
