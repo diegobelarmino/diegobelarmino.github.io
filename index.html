@@ -32,6 +32,7 @@
   </a>
   <nav class="nav" aria-label="Seções">
     <a href="#sobre">sobre</a>
+    <a href="#frentes">frentes</a>
     <a href="#stack">stack</a>
     <a href="#projetos">projetos</a>
     <a href="#certificacoes">certificações</a>
@@ -61,7 +62,7 @@
 
       <p class="typed reveal" style="--d:180ms">
         <span class="prompt mono" aria-hidden="true">&gt;</span>
-        <span id="typed" class="mono" aria-live="polite">construo automações com agentes de IA</span><span class="caret" aria-hidden="true"></span>
+        <span id="typed" class="mono" aria-live="polite">construo produtos full stack com Next.js e Python</span><span class="caret" aria-hidden="true"></span>
       </p>
 
       <p class="hero-note reveal" style="--d:240ms">
@@ -83,8 +84,11 @@
 diego belarmino
 
 <span class="t-cmd">$ cat stack.txt</span>
-next.js · react · python
-flask · mysql · n8n · llms
+next.js · react · python · node
+mysql · postgres · redis · n8n
+
+<span class="t-cmd">$ docker ps</span>
+nginx · k8s · linux · ci/cd
 
 <span class="t-cmd">$ systemctl status atuacao</span>
 <span class="t-ok">●</span> prefeitura de catanduva   <span class="t-ok">active</span>
@@ -97,8 +101,8 @@ flask · mysql · n8n · llms
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span><i>$</i> python -m flask run <b>·</b> <i>$</i> mysql -u root -p <b>·</b> <i>$</i> nginx -s reload <b>·</b> <i>$</i> systemctl restart actus <b>·</b> <i>$</i> n8n start <b>·</b> <i>$</i> git push origin main <b>·</b> </span>
-      <span><i>$</i> python -m flask run <b>·</b> <i>$</i> mysql -u root -p <b>·</b> <i>$</i> nginx -s reload <b>·</b> <i>$</i> systemctl restart actus <b>·</b> <i>$</i> n8n start <b>·</b> <i>$</i> git push origin main <b>·</b> </span>
+      <span><i>$</i> docker compose up -d <b>·</b> <i>$</i> kubectl get pods <b>·</b> <i>$</i> nginx -s reload <b>·</b> <i>$</i> systemctl status actus <b>·</b> <i>$</i> n8n start <b>·</b> <i>$</i> git push origin main <b>·</b> </span>
+      <span><i>$</i> docker compose up -d <b>·</b> <i>$</i> kubectl get pods <b>·</b> <i>$</i> nginx -s reload <b>·</b> <i>$</i> systemctl status actus <b>·</b> <i>$</i> n8n start <b>·</b> <i>$</i> git push origin main <b>·</b> </span>
     </div>
   </div>
 
@@ -112,8 +116,8 @@ flask · mysql · n8n · llms
     <div class="about-grid">
       <div class="about-text">
         <p class="reveal">Desenvolvedor full stack e analista de sistemas com mais de 10 anos de código em produção. Atuo na área de Tecnologia da Informação da <strong>Prefeitura Municipal de Catanduva</strong> e sou fundador da <strong>Actus Sistemas</strong>, onde entrego software sob medida para organizações públicas e privadas.</p>
-        <p class="reveal" style="--d:80ms">Trabalho as duas pontas: interfaces em <strong>Next.js e React</strong> na frente, <strong>APIs em Python/Flask e Node.js</strong> no back, <strong>MySQL</strong> no dado e <strong>Linux/VPS</strong> no deploy.</p>
-        <p class="reveal" style="--d:160ms">Nos últimos anos o foco virou <strong>automação com IA</strong>: fluxos em <strong>n8n</strong>, <strong>agentes</strong> que integram sistemas e <strong>LLMs</strong> para decidir, resumir e executar — do atendimento no WhatsApp à leitura de documentos. Também opero <strong>segurança e infraestrutura</strong>, porque automação sem servidor estável não fica de pé.</p>
+        <p class="reveal" style="--d:80ms">Trabalho as duas pontas: interfaces em <strong>Next.js e React</strong> na frente, <strong>APIs em Python/Flask e Node.js</strong> no back, <strong>MySQL e PostgreSQL</strong> no dado e <strong>Linux/Nginx</strong> no deploy. A infraestrutura vai junto — <strong>Docker, Kubernetes, CI/CD e observabilidade</strong>.</p>
+        <p class="reveal" style="--d:160ms">Nos últimos anos o foco virou <strong>automação com IA</strong> (n8n, agentes e LLMs) e <strong>segurança de verdade</strong>: hardening, OWASP, gestão de segredos e LGPD. Do diagnóstico ao monitoramento, um responsável só.</p>
       </div>
 
       <ul class="stats" aria-label="Números">
@@ -126,8 +130,8 @@ flask · mysql · n8n · llms
           <span class="stat-label mono">certificações em 2026</span>
         </li>
         <li class="reveal" style="--d:140ms">
-          <span class="stat-value" data-count="4">0</span>
-          <span class="stat-label mono">projetos públicos</span>
+          <span class="stat-value" data-count="6">0</span>
+          <span class="stat-label mono">projetos em destaque</span>
         </li>
         <li class="reveal" style="--d:210ms">
           <span class="stat-value" data-count="1">0</span>
@@ -137,10 +141,68 @@ flask · mysql · n8n · llms
     </div>
   </section>
 
+  <!-- ───────────────────────── FRENTES ───────────────────────── -->
+  <section class="section" id="frentes">
+    <header class="section-head">
+      <p class="kicker mono reveal">[[03_00_FRENTES]]</p>
+      <h2 class="display-2 reveal" style="--d:60ms">AS FRENTES QUE<br>EU DOMINO</h2>
+    </header>
+
+    <div class="projects">
+      <article class="project reveal" data-tilt="5">
+        <span class="project-index mono">01</span>
+        <h3 class="project-title">Full Stack</h3>
+        <p class="project-sub mono">produto de ponta a ponta</p>
+        <p class="project-desc">Do layout ao banco: interfaces em Next.js e React, APIs em Python e Node.js, modelagem e integração. Um responsável só, sem handoff quebrado.</p>
+        <ul class="tags"><li>Next.js</li><li>React</li><li>Flask</li><li>Node.js</li></ul>
+      </article>
+
+      <article class="project reveal" style="--d:80ms" data-tilt="5">
+        <span class="project-index mono">02</span>
+        <h3 class="project-title">IA &amp; Automação</h3>
+        <p class="project-sub mono">processo que roda sozinho</p>
+        <p class="project-desc">Agentes, LLMs e n8n integrados aos sistemas da empresa. Atendimento, leitura de documentos e rotinas que deixam de ser trabalho manual.</p>
+        <ul class="tags"><li>n8n</li><li>Agentes</li><li>LLMs</li><li>RAG</li></ul>
+      </article>
+
+      <article class="project reveal" data-tilt="5">
+        <span class="project-index mono">03</span>
+        <h3 class="project-title">DevOps &amp; Cloud</h3>
+        <p class="project-sub mono">entrega com previsibilidade</p>
+        <p class="project-desc">Docker e Kubernetes no empacotamento, CI/CD no GitHub Actions, Linux e Nginx na operação. Deploy repetível, rollback sem drama.</p>
+        <ul class="tags"><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>Linux</li></ul>
+      </article>
+
+      <article class="project reveal" style="--d:80ms" data-tilt="5">
+        <span class="project-index mono">04</span>
+        <h3 class="project-title">Cibersegurança</h3>
+        <p class="project-sub mono">sistema que se defende</p>
+        <p class="project-desc">Hardening de servidor, OWASP Top 10, gestão de segredos, princípio do menor privilégio e conformidade com a LGPD.</p>
+        <ul class="tags"><li>OWASP</li><li>Hardening</li><li>LGPD</li><li>Segredos</li></ul>
+      </article>
+
+      <article class="project reveal" data-tilt="5">
+        <span class="project-index mono">05</span>
+        <h3 class="project-title">Dados &amp; ML</h3>
+        <p class="project-sub mono">decisão com evidência</p>
+        <p class="project-desc">Modelagem relacional, ETL e análise com Pandas e Scikit-Learn. Métrica honesta, baseline comparado e limite do modelo explicado.</p>
+        <ul class="tags"><li>MySQL</li><li>PostgreSQL</li><li>Pandas</li><li>Scikit-Learn</li></ul>
+      </article>
+
+      <article class="project reveal" style="--d:80ms" data-tilt="5">
+        <span class="project-index mono">06</span>
+        <h3 class="project-title">Sistemas Críticos</h3>
+        <p class="project-sub mono">software que não pode cair</p>
+        <p class="project-desc">Sistemas municipais e corporativos com autenticação, integrações, backup e monitoramento. Disponibilidade é requisito, não sorte.</p>
+        <ul class="tags"><li>Uptime</li><li>Integrações</li><li>Backup</li><li>Observabilidade</li></ul>
+      </article>
+    </div>
+  </section>
+
   <!-- ───────────────────────── STACK ───────────────────────── -->
   <section class="section" id="stack">
     <header class="section-head">
-      <p class="kicker mono reveal">[[03_00_STACK]]</p>
+      <p class="kicker mono reveal">[[04_00_STACK]]</p>
       <h2 class="display-2 reveal" style="--d:60ms">COM O QUE<br>EU TRABALHO</h2>
     </header>
 
@@ -150,27 +212,35 @@ flask · mysql · n8n · llms
       </div>
       <div class="tr">
         <span class="td-layer mono">FUNDAÇÃO</span>
-        <span class="td-items">Python · TypeScript · Node.js · SQL · Git</span>
+        <span class="td-items">Python · TypeScript · JavaScript · SQL · Bash · Git</span>
       </div>
       <div class="tr">
         <span class="td-layer mono">FRONT-END</span>
-        <span class="td-items">Next.js · React · HTML/CSS · Design System</span>
+        <span class="td-items">Next.js · React · HTML/CSS · Design System · PWA</span>
       </div>
       <div class="tr">
         <span class="td-layer mono">BACKEND</span>
-        <span class="td-items">Flask · APIs REST · Autenticação · Integrações</span>
+        <span class="td-items">Flask · Node.js · APIs REST · Autenticação · Webhooks · Integrações</span>
       </div>
       <div class="tr">
         <span class="td-layer mono">DADOS &amp; ML</span>
-        <span class="td-items">MySQL · Modelagem · Pandas · Scikit-Learn · Matplotlib</span>
+        <span class="td-items">MySQL · PostgreSQL · Redis · Modelagem · Pandas · Scikit-Learn · Matplotlib</span>
       </div>
       <div class="tr">
         <span class="td-layer mono">IA &amp; AUTOMAÇÃO</span>
-        <span class="td-items">n8n · Agentes de IA · LLMs · Azure AI · Workflows</span>
+        <span class="td-items">n8n · Agentes de IA · LLMs · RAG · Azure AI · MCP · Workflows</span>
       </div>
       <div class="tr">
-        <span class="td-layer mono">INFRA &amp; SEGURANÇA</span>
-        <span class="td-items">Linux · VPS · Nginx · Deploy · GitHub Actions · Cibersegurança</span>
+        <span class="td-layer mono">DEVOPS &amp; CLOUD</span>
+        <span class="td-items">Docker · Kubernetes · GitHub Actions · CI/CD · Linux · VPS · Nginx · systemd</span>
+      </div>
+      <div class="tr">
+        <span class="td-layer mono">SEGURANÇA</span>
+        <span class="td-items">Cibersegurança · OWASP Top 10 · Hardening · Gestão de segredos · LGPD · Backups</span>
+      </div>
+      <div class="tr">
+        <span class="td-layer mono">ENGENHARIA</span>
+        <span class="td-items">Testes automatizados · Code review · Observabilidade · Documentação · Auditoria</span>
       </div>
     </div>
   </section>
@@ -178,7 +248,7 @@ flask · mysql · n8n · llms
   <!-- ───────────────────────── PROJETOS ───────────────────────── -->
   <section class="section" id="projetos">
     <header class="section-head">
-      <p class="kicker mono reveal">[[04_00_PROJETOS]]</p>
+      <p class="kicker mono reveal">[[05_00_PROJETOS]]</p>
       <h2 class="display-2 reveal" style="--d:60ms">COISAS QUE<br>EU CONSTRUÍ</h2>
     </header>
 
@@ -256,7 +326,7 @@ flask · mysql · n8n · llms
   <!-- ───────────────────────── CERTIFICAÇÕES ───────────────────────── -->
   <section class="section" id="certificacoes">
     <header class="section-head">
-      <p class="kicker mono reveal">[[05_00_CREDENCIAIS]]</p>
+      <p class="kicker mono reveal">[[06_00_CREDENCIAIS]]</p>
       <h2 class="display-2 reveal" style="--d:60ms">O QUE EU<br>PROVEI SABER</h2>
     </header>
 
@@ -299,7 +369,7 @@ flask · mysql · n8n · llms
   <!-- ───────────────────────── CONTATO ───────────────────────── -->
   <section class="section section-contact" id="contato">
     <header class="section-head">
-      <p class="kicker mono reveal">[[06_00_CONTATO]]</p>
+      <p class="kicker mono reveal">[[07_00_CONTATO]]</p>
       <h2 class="display-2 reveal" style="--d:60ms">VAMOS<br>CONVERSAR</h2>
     </header>
 

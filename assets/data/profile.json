@@ -2,7 +2,7 @@
   "name": "Diego Belarmino",
   "handle": "diegobelarmino",
   "role": "Senior Full Stack Engineer & Systems Analyst",
-  "tagline": "Do banco ao Nginx.",
+  "tagline": "Do banco ao Kubernetes.",
   "location": "Catanduva, SP · remoto",
   "since": 2015,
   "headline": [
@@ -11,46 +11,128 @@
     "Fundador da Actus Sistemas."
   ],
   "roles": [
-    "construo automações com agentes de IA",
-    "desenvolvo full stack com Next.js e Python",
-    "administro VPS Linux do banco ao Nginx",
-    "integro LLMs em fluxos de n8n"
+    "construo produtos full stack com Next.js e Python",
+    "containerizo e orquestro com Docker e Kubernetes",
+    "automatizo operações com agentes de IA e LLMs",
+    "endureço ambientes com foco em cibersegurança"
   ],
   "stats": [
     { "value": 10, "suffix": "+", "label": "anos de código" },
     { "value": 4, "suffix": "", "label": "certificações em 2026" },
-    { "value": 4, "suffix": "", "label": "projetos públicos" },
+    { "value": 6, "suffix": "", "label": "projetos em destaque" },
     { "value": 1, "suffix": "", "label": "empresa fundada" }
   ],
   "about": [
     "Desenvolvedor full stack e analista de sistemas com mais de 10 anos de código em produção. Atuo na área de Tecnologia da Informação da Prefeitura Municipal de Catanduva e sou fundador da Actus Sistemas, onde entrego software sob medida para organizações públicas e privadas.",
-    "Trabalho as duas pontas: interfaces em Next.js e React na frente, APIs em Python/Flask e Node.js no back, MySQL no dado e Linux/VPS no deploy.",
-    "Nos últimos anos o foco virou automação com IA: fluxos em n8n, agentes que integram sistemas e LLMs para decidir, resumir e executar — do atendimento no WhatsApp à leitura de documentos. Também opero segurança e infraestrutura, porque automação sem servidor estável não fica de pé."
+    "Trabalho as duas pontas: interfaces em Next.js e React na frente, APIs em Python/Flask e Node.js no back, MySQL e PostgreSQL no dado, e Linux/Nginx no deploy. A infraestrutura vai junto: Docker, Kubernetes, CI/CD e observabilidade para os sistemas não pararem.",
+    "Nos últimos anos o foco virou automação com IA — fluxos em n8n, agentes que integram sistemas e LLMs para decidir, resumir e executar. E, como software exposto precisa se defender, opero segurança de verdade: hardening, gestão de segredos, OWASP, LGPD e rotina de backup."
+  ],
+  "pillars": [
+    {
+      "index": "01",
+      "title": "FULL STACK",
+      "subtitle": "produto de ponta a ponta",
+      "description": "Do layout ao banco: interfaces em Next.js e React, APIs em Python e Node.js, modelagem e integração. Um responsável só, sem handoff quebrado.",
+      "tags": ["Next.js", "React", "Flask", "Node.js"]
+    },
+    {
+      "index": "02",
+      "title": "IA & AUTOMAÇÃO",
+      "subtitle": "processo que roda sozinho",
+      "description": "Agentes, LLMs e n8n integrados aos sistemas da empresa. Atendimento, leitura de documentos e rotinas que deixam de ser trabalho manual.",
+      "tags": ["n8n", "Agentes", "LLMs", "RAG"]
+    },
+    {
+      "index": "03",
+      "title": "DEVOPS & CLOUD",
+      "subtitle": "entrega com previsibilidade",
+      "description": "Docker e Kubernetes no empacotamento, CI/CD no GitHub Actions, Linux e Nginx na operação. Deploy repetível, rollback sem drama.",
+      "tags": ["Docker", "Kubernetes", "CI/CD", "Linux"]
+    },
+    {
+      "index": "04",
+      "title": "CIBERSEGURANÇA",
+      "subtitle": "sistema que se defende",
+      "description": "Hardening de servidor, OWASP Top 10, gestão de segredos, princípio do menor privilégio e conformidade com a LGPD.",
+      "tags": ["OWASP", "Hardening", "LGPD", "Segredos"]
+    },
+    {
+      "index": "05",
+      "title": "DADOS & ML",
+      "subtitle": "decisão com evidência",
+      "description": "Modelagem relacional, ETL e análise com Pandas e Scikit-Learn. Métrica honesta, baseline comparado e limite do modelo explicado.",
+      "tags": ["MySQL", "PostgreSQL", "Pandas", "Scikit-Learn"]
+    },
+    {
+      "index": "06",
+      "title": "SISTEMAS CRÍTICOS",
+      "subtitle": "software que não pode cair",
+      "description": "Sistemas municipais e corporativos com autenticação, integrações, backup e monitoramento. Disponibilidade é requisito, não sorte.",
+      "tags": ["Uptime", "Integrações", "Backup", "Observabilidade"]
+    }
+  ],
+  "architecture": [
+    {
+      "layer": "EXPERIÊNCIA",
+      "items": ["Next.js", "React", "PWA", "Design System"]
+    },
+    {
+      "layer": "APLICAÇÃO",
+      "items": ["Flask", "Node.js", "APIs REST", "Webhooks", "n8n"]
+    },
+    {
+      "layer": "DADOS",
+      "items": ["MySQL", "PostgreSQL", "Redis", "Pandas"]
+    },
+    {
+      "layer": "PLATAFORMA",
+      "items": ["Docker", "Kubernetes", "Linux", "Nginx", "CI/CD"]
+    },
+    {
+      "layer": "SEGURANÇA",
+      "items": ["OWASP", "Hardening", "Segredos", "LGPD", "Backups"]
+    }
+  ],
+  "process": [
+    { "step": "DIAGNÓSTICO", "detail": "entender o problema antes do código" },
+    { "step": "ARQUITETURA", "detail": "desenho da solução e dos limites" },
+    { "step": "BUILD", "detail": "entregas pequenas e testadas" },
+    { "step": "CONTAINER", "detail": "Docker e Kubernetes no empacotamento" },
+    { "step": "DEPLOY", "detail": "CI/CD com rollback e janela segura" },
+    { "step": "MONITORAR", "detail": "logs, saúde e evolução contínua" }
   ],
   "stack": [
     {
       "layer": "FUNDAÇÃO",
-      "items": ["Python", "TypeScript", "Node.js", "SQL", "Git"]
+      "items": ["Python", "TypeScript", "JavaScript", "SQL", "Bash", "Git"]
     },
     {
       "layer": "FRONT-END",
-      "items": ["Next.js", "React", "HTML/CSS", "Design System"]
+      "items": ["Next.js", "React", "HTML/CSS", "Design System", "PWA"]
     },
     {
       "layer": "BACKEND",
-      "items": ["Flask", "APIs REST", "Autenticação", "Integrações"]
+      "items": ["Flask", "Node.js", "APIs REST", "Autenticação", "Webhooks", "Integrações"]
     },
     {
       "layer": "DADOS & ML",
-      "items": ["MySQL", "Modelagem", "Pandas", "Scikit-Learn", "Matplotlib"]
+      "items": ["MySQL", "PostgreSQL", "Redis", "Modelagem", "Pandas", "Scikit-Learn", "Matplotlib"]
     },
     {
       "layer": "IA & AUTOMAÇÃO",
-      "items": ["n8n", "Agentes de IA", "LLMs", "Azure AI", "Workflows"]
+      "items": ["n8n", "Agentes de IA", "LLMs", "RAG", "Azure AI", "MCP", "Workflows"]
     },
     {
-      "layer": "INFRA & SEGURANÇA",
-      "items": ["Linux", "VPS", "Nginx", "Deploy", "GitHub Actions", "Cibersegurança"]
+      "layer": "DEVOPS & CLOUD",
+      "items": ["Docker", "Kubernetes", "GitHub Actions", "CI/CD", "Linux", "VPS", "Nginx", "systemd"]
+    },
+    {
+      "layer": "SEGURANÇA",
+      "items": ["Cibersegurança", "OWASP Top 10", "Hardening", "Gestão de segredos", "LGPD", "Backups"]
+    },
+    {
+      "layer": "ENGENHARIA",
+      "items": ["Testes automatizados", "Code review", "Observabilidade", "Documentação", "Auditoria"]
     }
   ],
   "projects": [

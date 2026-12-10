@@ -121,10 +121,10 @@ const CONTACT_WHATSAPP = ""; // formato internacional, só dígitos
   /* ── texto rotativo no hero ────────────────────────────── */
   const typed = $("#typed");
   const phrases = [
-    "construo automações com agentes de IA",
-    "desenvolvo full stack com Next.js e Python",
-    "administro VPS Linux do banco ao Nginx",
-    "integro LLMs em fluxos de n8n",
+    "construo produtos full stack com Next.js e Python",
+    "containerizo e orquestro com Docker e Kubernetes",
+    "automatizo operações com agentes de IA e LLMs",
+    "endureço ambientes com foco em cibersegurança",
   ];
 
   if (typed) {
