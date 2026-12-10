@@ -41,8 +41,8 @@
       "items": ["Flask", "APIs REST", "Autenticação", "Integrações"]
     },
     {
-      "layer": "DADOS",
-      "items": ["MySQL", "Modelagem", "Pandas", "Matplotlib"]
+      "layer": "DADOS & ML",
+      "items": ["MySQL", "Modelagem", "Pandas", "Scikit-Learn", "Matplotlib"]
     },
     {
       "layer": "IA & AUTOMAÇÃO",
@@ -75,24 +75,44 @@
       "url": "https://github.com/diegobelarmino/inspecao"
     },
     {
-      "slug": "trabalho-unifecaf",
+      "slug": "arvore-decisao-fraudes",
       "index": "03",
+      "title": "Fraudes",
+      "subtitle": "classificação com árvore",
+      "description": "Classificação de fraudes em transações bancárias com árvore de decisão: sensibilidade, especificidade, limiar escolhido por custo e análise crítica do modelo.",
+      "tags": ["Machine learning", "Python", "Pandas"],
+      "status": "concluído",
+      "url": "https://github.com/diegobelarmino/arvore-decisao-fraudes"
+    },
+    {
+      "slug": "ml-vendas-scikit",
+      "index": "04",
+      "title": "Previsão",
+      "subtitle": "vendas com Scikit-Learn",
+      "description": "Previsão de vendas com holdout temporal honesto nos 12 meses do desafio e comparação de modelos contra baselines em uma série de 48 meses.",
+      "tags": ["Scikit-Learn", "Séries temporais", "Python"],
+      "status": "concluído",
+      "url": "https://github.com/diegobelarmino/ml-vendas-scikit"
+    },
+    {
+      "slug": "eda-netflix-top10",
+      "index": "05",
+      "title": "Netflix EDA",
+      "subtitle": "análise reprodutível",
+      "description": "EDA do Netflix Daily Top 10: tipos, período, nulos, sentinelas e outliers — com relatório gerado por código e 39 testes automatizados.",
+      "tags": ["Pandas", "EDA", "Testes"],
+      "status": "concluído",
+      "url": "https://github.com/diegobelarmino/eda-netflix-top10"
+    },
+    {
+      "slug": "trabalho-unifecaf",
+      "index": "06",
       "title": "Qualidade",
       "subtitle": "aplicação web",
       "description": "Gestão de qualidade e armazenamento de peças: cadastro, inspeção e painel de relatório por motivo de reprovação, com autenticação e MySQL por trás.",
       "tags": ["Flask", "MySQL", "Web"],
       "status": "concluído",
       "url": "https://github.com/diegobelarmino/trabalho-unifecaf"
-    },
-    {
-      "slug": "estatistica-para-devs",
-      "index": "04",
-      "title": "Estatística",
-      "subtitle": "análise de dados",
-      "description": "Desafio de estatística para devs: tratamento de faturamento com Pandas e visualizações com Matplotlib sobre dados reais.",
-      "tags": ["Pandas", "Matplotlib", "Notebook"],
-      "status": "concluído",
-      "url": "https://github.com/diegobelarmino/estatistica-para-devs"
     }
   ],
   "certifications": [
