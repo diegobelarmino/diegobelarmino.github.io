@@ -34,6 +34,7 @@
     <a href="#sobre">sobre</a>
     <a href="#frentes">frentes</a>
     <a href="#stack">stack</a>
+    <a href="#seguranca">segurança</a>
     <a href="#projetos">projetos</a>
     <a href="#certificacoes">certificações</a>
     <a href="#contato" class="nav-cta">contato</a>
@@ -62,7 +63,7 @@
 
       <p class="typed reveal" style="--d:180ms">
         <span class="prompt mono" aria-hidden="true">&gt;</span>
-        <span id="typed" class="mono" aria-live="polite">construo produtos full stack com Next.js e Python</span><span class="caret" aria-hidden="true"></span>
+        <span id="typed" class="mono" aria-live="polite">construo produtos full stack com Next.js, Python e Node</span><span class="caret" aria-hidden="true"></span>
       </p>
 
       <p class="hero-note reveal" style="--d:240ms">
@@ -84,11 +85,14 @@
 diego belarmino
 
 <span class="t-cmd">$ cat stack.txt</span>
-next.js · react · python · node
-mysql · postgres · redis · n8n
+next.js · react · ts · python
+flask · fastapi · node · postgres
 
 <span class="t-cmd">$ docker ps</span>
-nginx · k8s · linux · ci/cd
+k8s · nginx · linux · ci/cd
+
+<span class="t-cmd">$ security audit</span>
+jwt · csp · owasp · lgpd
 
 <span class="t-cmd">$ systemctl status atuacao</span>
 <span class="t-ok">●</span> prefeitura de catanduva   <span class="t-ok">active</span>
@@ -101,8 +105,8 @@ nginx · k8s · linux · ci/cd
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span><i>$</i> docker compose up -d <b>·</b> <i>$</i> kubectl get pods <b>·</b> <i>$</i> nginx -s reload <b>·</b> <i>$</i> systemctl status actus <b>·</b> <i>$</i> n8n start <b>·</b> <i>$</i> git push origin main <b>·</b> </span>
-      <span><i>$</i> docker compose up -d <b>·</b> <i>$</i> kubectl get pods <b>·</b> <i>$</i> nginx -s reload <b>·</b> <i>$</i> systemctl status actus <b>·</b> <i>$</i> n8n start <b>·</b> <i>$</i> git push origin main <b>·</b> </span>
+      <span><i>$</i> docker compose up -d <b>·</b> <i>$</i> kubectl get pods <b>·</b> <i>$</i> nginx -s reload <b>·</b> <i>$</i> systemctl status actus <b>·</b> <i>$</i> n8n start <b>·</b> <i>$</i> swift build <b>·</b> <i>$</i> git push origin main <b>·</b> </span>
+      <span><i>$</i> docker compose up -d <b>·</b> <i>$</i> kubectl get pods <b>·</b> <i>$</i> nginx -s reload <b>·</b> <i>$</i> systemctl status actus <b>·</b> <i>$</i> n8n start <b>·</b> <i>$</i> swift build <b>·</b> <i>$</i> git push origin main <b>·</b> </span>
     </div>
   </div>
 
@@ -116,8 +120,9 @@ nginx · k8s · linux · ci/cd
     <div class="about-grid">
       <div class="about-text">
         <p class="reveal">Desenvolvedor full stack e analista de sistemas com mais de 10 anos de código em produção. Atuo na área de Tecnologia da Informação da <strong>Prefeitura Municipal de Catanduva</strong> e sou fundador da <strong>Actus Sistemas</strong>, onde entrego software sob medida para organizações públicas e privadas.</p>
-        <p class="reveal" style="--d:80ms">Trabalho as duas pontas: interfaces em <strong>Next.js e React</strong> na frente, <strong>APIs em Python/Flask e Node.js</strong> no back, <strong>MySQL e PostgreSQL</strong> no dado e <strong>Linux/Nginx</strong> no deploy. A infraestrutura vai junto — <strong>Docker, Kubernetes, CI/CD e observabilidade</strong>.</p>
-        <p class="reveal" style="--d:160ms">Nos últimos anos o foco virou <strong>automação com IA</strong> (n8n, agentes e LLMs) e <strong>segurança de verdade</strong>: hardening, OWASP, gestão de segredos e LGPD. Do diagnóstico ao monitoramento, um responsável só.</p>
+        <p class="reveal" style="--d:80ms">No <strong>front-end</strong>, Next.js, React e TypeScript com componentes, estados de loading e erro, acessibilidade e PWA. No <strong>back-end</strong>, Flask, FastAPI e Node.js com APIs REST, contrato, JWT, autorização, webhooks e integrações. No <strong>dado</strong>, MySQL, PostgreSQL e Redis com modelagem, índices e consultas de produção.</p>
+        <p class="reveal" style="--d:140ms">Opero a entrega inteira: <strong>Docker e Kubernetes</strong>, GitHub Actions e CI/CD, Linux e Nginx, healthchecks e observabilidade. E trato <strong>segurança como requisito</strong>: JWT de acesso curto com refresh, bcrypt, rate limiting, CSP, HSTS, TLS, OWASP Top 10, segredos fora do repositório, LGPD, backup e auditoria.</p>
+        <p class="reveal" style="--d:200ms">O foco também virou <strong>IA e automação</strong> (n8n, agentes, LLMs, RAG, Azure AI) e, agora, <strong>mobile</strong>: curso de apps iOS com Swift, SwiftUI e Xcode, com o mesmo rigor de contrato, estado e teste.</p>
       </div>
 
       <ul class="stats" aria-label="Números">
@@ -130,7 +135,7 @@ nginx · k8s · linux · ci/cd
           <span class="stat-label mono">certificações em 2026</span>
         </li>
         <li class="reveal" style="--d:140ms">
-          <span class="stat-value" data-count="6">0</span>
+          <span class="stat-value" data-count="10">0</span>
           <span class="stat-label mono">projetos em destaque</span>
         </li>
         <li class="reveal" style="--d:210ms">
@@ -153,36 +158,52 @@ nginx · k8s · linux · ci/cd
         <span class="project-index mono">01</span>
         <h3 class="project-title">Full Stack</h3>
         <p class="project-sub mono">produto de ponta a ponta</p>
-        <p class="project-desc">Do layout ao banco: interfaces em Next.js e React, APIs em Python e Node.js, modelagem e integração. Um responsável só, sem handoff quebrado.</p>
+        <p class="project-desc">Do layout ao banco: interfaces em Next.js e React, APIs em Python e Node.js, autenticação, integrações e deploy. Um responsável só, sem handoff quebrado.</p>
         <ul class="tags"><li>Next.js</li><li>React</li><li>Flask</li><li>Node.js</li></ul>
       </article>
 
       <article class="project reveal" style="--d:80ms" data-tilt="5">
         <span class="project-index mono">02</span>
-        <h3 class="project-title">IA &amp; Automação</h3>
-        <p class="project-sub mono">processo que roda sozinho</p>
-        <p class="project-desc">Agentes, LLMs e n8n integrados aos sistemas da empresa. Atendimento, leitura de documentos e rotinas que deixam de ser trabalho manual.</p>
-        <ul class="tags"><li>n8n</li><li>Agentes</li><li>LLMs</li><li>RAG</li></ul>
+        <h3 class="project-title">Front-end</h3>
+        <p class="project-sub mono">interface que aguenta produção</p>
+        <p class="project-desc">TypeScript, componentes, estados de loading e erro, acessibilidade, responsividade e PWA. A tela é parte do contrato, não enfeite.</p>
+        <ul class="tags"><li>TypeScript</li><li>React</li><li>Next.js</li><li>PWA</li></ul>
       </article>
 
       <article class="project reveal" data-tilt="5">
         <span class="project-index mono">03</span>
-        <h3 class="project-title">DevOps &amp; Cloud</h3>
-        <p class="project-sub mono">entrega com previsibilidade</p>
-        <p class="project-desc">Docker e Kubernetes no empacotamento, CI/CD no GitHub Actions, Linux e Nginx na operação. Deploy repetível, rollback sem drama.</p>
-        <ul class="tags"><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>Linux</li></ul>
+        <h3 class="project-title">Backend &amp; APIs</h3>
+        <p class="project-sub mono">serviço previsível</p>
+        <p class="project-desc">APIs REST com contrato, validação, autenticação JWT, autorização, paginação, idempotência e integrações via webhook.</p>
+        <ul class="tags"><li>Flask</li><li>FastAPI</li><li>Node.js</li><li>REST</li></ul>
       </article>
 
       <article class="project reveal" style="--d:80ms" data-tilt="5">
         <span class="project-index mono">04</span>
-        <h3 class="project-title">Cibersegurança</h3>
-        <p class="project-sub mono">sistema que se defende</p>
-        <p class="project-desc">Hardening de servidor, OWASP Top 10, gestão de segredos, princípio do menor privilégio e conformidade com a LGPD.</p>
-        <ul class="tags"><li>OWASP</li><li>Hardening</li><li>LGPD</li><li>Segredos</li></ul>
+        <h3 class="project-title">IA &amp; Automação</h3>
+        <p class="project-sub mono">processo que roda sozinho</p>
+        <p class="project-desc">Agentes, LLMs e n8n integrados aos sistemas. Atendimento, leitura de documentos, RAG e rotinas que deixam de ser manuais.</p>
+        <ul class="tags"><li>n8n</li><li>LLMs</li><li>RAG</li><li>MCP</li></ul>
       </article>
 
       <article class="project reveal" data-tilt="5">
         <span class="project-index mono">05</span>
+        <h3 class="project-title">DevOps &amp; Cloud</h3>
+        <p class="project-sub mono">entrega com previsibilidade</p>
+        <p class="project-desc">Docker e Kubernetes no empacotamento, CI/CD no GitHub Actions, Linux e Nginx na operação. Deploy repetível e rollback sem drama.</p>
+        <ul class="tags"><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>Linux</li></ul>
+      </article>
+
+      <article class="project reveal" style="--d:80ms" data-tilt="5">
+        <span class="project-index mono">06</span>
+        <h3 class="project-title">Cibersegurança</h3>
+        <p class="project-sub mono">sistema que se defende</p>
+        <p class="project-desc">JWT access/refresh, bcrypt, rate limit, CSP, HSTS, TLS, OWASP Top 10, gestão de segredos, LGPD e backups.</p>
+        <ul class="tags"><li>OWASP</li><li>JWT</li><li>CSP</li><li>LGPD</li></ul>
+      </article>
+
+      <article class="project reveal" data-tilt="5">
+        <span class="project-index mono">07</span>
         <h3 class="project-title">Dados &amp; ML</h3>
         <p class="project-sub mono">decisão com evidência</p>
         <p class="project-desc">Modelagem relacional, ETL e análise com Pandas e Scikit-Learn. Métrica honesta, baseline comparado e limite do modelo explicado.</p>
@@ -190,11 +211,11 @@ nginx · k8s · linux · ci/cd
       </article>
 
       <article class="project reveal" style="--d:80ms" data-tilt="5">
-        <span class="project-index mono">06</span>
-        <h3 class="project-title">Sistemas Críticos</h3>
-        <p class="project-sub mono">software que não pode cair</p>
-        <p class="project-desc">Sistemas municipais e corporativos com autenticação, integrações, backup e monitoramento. Disponibilidade é requisito, não sorte.</p>
-        <ul class="tags"><li>Uptime</li><li>Integrações</li><li>Backup</li><li>Observabilidade</li></ul>
+        <span class="project-index mono">08</span>
+        <h3 class="project-title">Mobile · em formação</h3>
+        <p class="project-sub mono">apps nativos com Swift</p>
+        <p class="project-desc">Curso de desenvolvimento iOS: Swift, SwiftUI e Xcode. Aplicando o mesmo rigor de estado, contrato e teste do resto da stack.</p>
+        <ul class="tags"><li>Swift</li><li>SwiftUI</li><li>Xcode</li><li>iOS</li></ul>
       </article>
     </div>
   </section>
@@ -216,15 +237,19 @@ nginx · k8s · linux · ci/cd
       </div>
       <div class="tr">
         <span class="td-layer mono">FRONT-END</span>
-        <span class="td-items">Next.js · React · HTML/CSS · Design System · PWA</span>
+        <span class="td-items">Next.js · React · TypeScript · HTML/CSS · Design System · PWA · Acessibilidade</span>
       </div>
       <div class="tr">
         <span class="td-layer mono">BACKEND</span>
-        <span class="td-items">Flask · Node.js · APIs REST · Autenticação · Webhooks · Integrações</span>
+        <span class="td-items">Flask · FastAPI · Node.js · APIs REST · OpenAPI/Swagger · JWT · Webhooks · Integrações</span>
+      </div>
+      <div class="tr">
+        <span class="td-layer mono">MOBILE · EM FORMAÇÃO</span>
+        <span class="td-items">Swift · SwiftUI · Xcode · iOS</span>
       </div>
       <div class="tr">
         <span class="td-layer mono">DADOS &amp; ML</span>
-        <span class="td-items">MySQL · PostgreSQL · Redis · Modelagem · Pandas · Scikit-Learn · Matplotlib</span>
+        <span class="td-items">MySQL · PostgreSQL · Redis · Modelagem · Índices · Pandas · Scikit-Learn · Matplotlib</span>
       </div>
       <div class="tr">
         <span class="td-layer mono">IA &amp; AUTOMAÇÃO</span>
@@ -232,23 +257,63 @@ nginx · k8s · linux · ci/cd
       </div>
       <div class="tr">
         <span class="td-layer mono">DEVOPS &amp; CLOUD</span>
-        <span class="td-items">Docker · Kubernetes · GitHub Actions · CI/CD · Linux · VPS · Nginx · systemd</span>
+        <span class="td-items">Docker · Docker Compose · Kubernetes · GitHub Actions · CI/CD · Linux · VPS · Nginx · systemd · Healthchecks</span>
       </div>
       <div class="tr">
         <span class="td-layer mono">SEGURANÇA</span>
-        <span class="td-items">Cibersegurança · OWASP Top 10 · Hardening · Gestão de segredos · LGPD · Backups</span>
+        <span class="td-items">OWASP Top 10 · JWT · bcrypt · Rate limiting · CSP · HSTS · TLS · Hardening · Segredos · LGPD · Backups · Auditoria</span>
       </div>
       <div class="tr">
-        <span class="td-layer mono">ENGENHARIA</span>
-        <span class="td-items">Testes automatizados · Code review · Observabilidade · Documentação · Auditoria</span>
+        <span class="td-layer mono">QUALIDADE</span>
+        <span class="td-items">pytest · node:test · Ruff · Testes automatizados · Code review · Observabilidade · Documentação</span>
+      </div>
+      <div class="tr">
+        <span class="td-layer mono">PUBLICAÇÃO</span>
+        <span class="td-items">PyPI · Trusted Publishing · npm · Provenance · Versionamento semântico · CHANGELOG · Auditoria de repositório</span>
       </div>
     </div>
+  </section>
+
+  <!-- ───────────────────────── SEGURANÇA ───────────────────────── -->
+  <section class="section" id="seguranca">
+    <header class="section-head">
+      <p class="kicker mono reveal">[[05_00_SEGURANCA]]</p>
+      <h2 class="display-2 reveal" style="--d:60ms">SEGURANÇA EM<br>PROFUNDIDADE</h2>
+    </header>
+
+    <div class="table reveal">
+      <div class="tr th mono">
+        <span>camada</span><span>controles</span>
+      </div>
+      <div class="tr">
+        <span class="td-layer mono">IDENTIDADE &amp; SESSÃO</span>
+        <span class="td-items">JWT access 15 min · Refresh 7 dias · bcrypt custo 12 · Rate limit · Sessão suspeita</span>
+      </div>
+      <div class="tr">
+        <span class="td-layer mono">APLICAÇÃO</span>
+        <span class="td-items">Validação de entrada · CSP restritiva · X-Frame-Options DENY · HSTS · Cookies HttpOnly/Secure/SameSite</span>
+      </div>
+      <div class="tr">
+        <span class="td-layer mono">API &amp; DADOS</span>
+        <span class="td-items">Autorização · Erros saneados · Segredos no vault · Backup testado · LGPD &amp; retenção</span>
+      </div>
+      <div class="tr">
+        <span class="td-layer mono">INFRAESTRUTURA</span>
+        <span class="td-items">TLS 1.2/1.3 · Nginx como borda · Hardening · Menor privilégio · Portas mínimas</span>
+      </div>
+      <div class="tr">
+        <span class="td-layer mono">MONITORAMENTO</span>
+        <span class="td-items">Logs de segurança · Healthchecks · Alertas · Auditoria de acesso · Resposta a incidente</span>
+      </div>
+    </div>
+
+    <p class="section-note reveal">Defesa em profundidade: nenhum controle sozinho carrega o sistema. Identidade, aplicação, API, infraestrutura e monitoramento têm dono, teste e rotina de revisão.</p>
   </section>
 
   <!-- ───────────────────────── PROJETOS ───────────────────────── -->
   <section class="section" id="projetos">
     <header class="section-head">
-      <p class="kicker mono reveal">[[05_00_PROJETOS]]</p>
+      <p class="kicker mono reveal">[[06_00_PROJETOS]]</p>
       <h2 class="display-2 reveal" style="--d:60ms">COISAS QUE<br>EU CONSTRUÍ</h2>
     </header>
 
@@ -313,9 +378,53 @@ nginx · k8s · linux · ci/cd
         <span class="project-index mono">06</span>
         <h3 class="project-title">Qualidade</h3>
         <p class="project-sub mono">aplicação web</p>
-        <p class="project-desc">Gestão de qualidade e armazenamento de peças: cadastro, inspeção e painel de relatório por motivo de reprovação, com autenticação e MySQL por trás.</p>
+        <p class="project-desc">Gestão de qualidade e armazenamento de peças: cadastro, inspeção e relatório por motivo de reprovação, com JWT, bcrypt, CSP e MySQL por trás.</p>
         <ul class="tags mono">
-          <li>Flask</li><li>MySQL</li><li>Web</li>
+          <li>Flask</li><li>MySQL</li><li>Segurança</li>
+        </ul>
+        <span class="project-status mono">concluído</span>
+      </a>
+
+      <a class="project reveal" href="https://github.com/diegobelarmino/ml-aluguel" target="_blank" rel="noopener" data-tilt="6">
+        <span class="project-index mono">07</span>
+        <h3 class="project-title">Aluguel</h3>
+        <p class="project-sub mono">regressão múltipla</p>
+        <p class="project-desc">Predição de aluguel com regressão linear múltipla: coeficientes com intervalo de confiança, distância de Cook e diagnóstico de resíduos.</p>
+        <ul class="tags mono">
+          <li>Regressão</li><li>Statsmodels</li><li>Python</li>
+        </ul>
+        <span class="project-status mono">concluído</span>
+      </a>
+
+      <a class="project reveal" style="--d:80ms" href="https://github.com/diegobelarmino/ml-irrigacao" target="_blank" rel="noopener" data-tilt="6">
+        <span class="project-index mono">08</span>
+        <h3 class="project-title">Irrigação</h3>
+        <p class="project-sub mono">regressão e resíduos</p>
+        <p class="project-desc">Pipeline agrícola com EDA, correlação, regressão linear, inferência estatística e intervalo de previsão — incluindo quando o teste não se aplica.</p>
+        <ul class="tags mono">
+          <li>Regressão</li><li>Estatística</li><li>Python</li>
+        </ul>
+        <span class="project-status mono">concluído</span>
+      </a>
+
+      <a class="project reveal" href="https://github.com/diegobelarmino/regressao-polinomial-vendas" target="_blank" rel="noopener" data-tilt="6">
+        <span class="project-index mono">09</span>
+        <h3 class="project-title">Receita</h3>
+        <p class="project-sub mono">API, Streamlit e Docker</p>
+        <p class="project-desc">Regressão polinomial com diagnóstico de sinal, comparação de graus e entrega como API FastAPI + Streamlit em Docker Compose com healthcheck.</p>
+        <ul class="tags mono">
+          <li>FastAPI</li><li>Streamlit</li><li>Docker</li>
+        </ul>
+        <span class="project-status mono">concluído</span>
+      </a>
+
+      <a class="project reveal" style="--d:80ms" href="https://github.com/diegobelarmino/estatistica-para-devs" target="_blank" rel="noopener" data-tilt="6">
+        <span class="project-index mono">10</span>
+        <h3 class="project-title">Estatística</h3>
+        <p class="project-sub mono">Pandas e Matplotlib</p>
+        <p class="project-desc">Tratamento de faturamento com Pandas e visualizações em Matplotlib: média, gráfico de barras e série temporal, em script e notebook executado.</p>
+        <ul class="tags mono">
+          <li>Pandas</li><li>Matplotlib</li><li>Python</li>
         </ul>
         <span class="project-status mono">concluído</span>
       </a>
@@ -323,10 +432,31 @@ nginx · k8s · linux · ci/cd
     </div>
   </section>
 
+  <!-- ───────────────────────── EM FORMAÇÃO ───────────────────────── -->
+  <section class="section" id="formacao">
+    <header class="section-head">
+      <p class="kicker mono reveal">[[07_00_EM_FORMACAO]]</p>
+      <h2 class="display-2 reveal" style="--d:60ms">O QUE ESTOU<br>APRENDENDO</h2>
+    </header>
+
+    <div class="projects projects-single">
+      <article class="project reveal" data-tilt="4">
+        <span class="project-index mono">NOW</span>
+        <h3 class="project-title">Apps iOS com Swift</h3>
+        <p class="project-sub mono">curso em andamento</p>
+        <p class="project-desc">Do modelo de estado ao app publicado: Swift, SwiftUI e Xcode com a mesma disciplina de contrato, teste e revisão do resto da stack.</p>
+        <ul class="tags mono">
+          <li>Swift</li><li>SwiftUI</li><li>Xcode</li><li>iOS</li>
+        </ul>
+        <span class="project-status mono">em andamento</span>
+      </article>
+    </div>
+  </section>
+
   <!-- ───────────────────────── CERTIFICAÇÕES ───────────────────────── -->
   <section class="section" id="certificacoes">
     <header class="section-head">
-      <p class="kicker mono reveal">[[06_00_CREDENCIAIS]]</p>
+      <p class="kicker mono reveal">[[08_00_CREDENCIAIS]]</p>
       <h2 class="display-2 reveal" style="--d:60ms">O QUE EU<br>PROVEI SABER</h2>
     </header>
 
@@ -369,7 +499,7 @@ nginx · k8s · linux · ci/cd
   <!-- ───────────────────────── CONTATO ───────────────────────── -->
   <section class="section section-contact" id="contato">
     <header class="section-head">
-      <p class="kicker mono reveal">[[07_00_CONTATO]]</p>
+      <p class="kicker mono reveal">[[09_00_CONTATO]]</p>
       <h2 class="display-2 reveal" style="--d:60ms">VAMOS<br>CONVERSAR</h2>
     </header>
 

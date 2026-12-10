@@ -2,87 +2,106 @@
   "name": "Diego Belarmino",
   "handle": "diegobelarmino",
   "role": "Senior Full Stack Engineer & Systems Analyst",
-  "tagline": "Do banco ao Kubernetes.",
+  "tagline": "Do banco ao Kubernetes — com segurança.",
   "location": "Catanduva, SP · remoto",
   "since": 2015,
   "headline": [
     "Engenheiro full stack e analista de sistemas.",
-    "10+ anos de código em produção.",
-    "Fundador da Actus Sistemas."
+    "10+ anos de código em produção, do front ao Kubernetes.",
+    "Fundador da Actus Sistemas. Estudando Swift/iOS."
   ],
   "roles": [
-    "construo produtos full stack com Next.js e Python",
-    "containerizo e orquestro com Docker e Kubernetes",
-    "automatizo operações com agentes de IA e LLMs",
-    "endureço ambientes com foco em cibersegurança"
+    "construo produtos full stack com Next.js, Python e Node",
+    "opero Docker, Kubernetes e CI/CD em produção",
+    "aplico segurança: JWT, OWASP, CSP, LGPD e hardening",
+    "automatizo com IA e estudo apps em Swift"
   ],
   "stats": [
     { "value": 10, "suffix": "+", "label": "anos de código" },
     { "value": 4, "suffix": "", "label": "certificações em 2026" },
-    { "value": 6, "suffix": "", "label": "projetos em destaque" },
+    { "value": 10, "suffix": "", "label": "projetos em destaque" },
     { "value": 1, "suffix": "", "label": "empresa fundada" }
   ],
   "about": [
     "Desenvolvedor full stack e analista de sistemas com mais de 10 anos de código em produção. Atuo na área de Tecnologia da Informação da Prefeitura Municipal de Catanduva e sou fundador da Actus Sistemas, onde entrego software sob medida para organizações públicas e privadas.",
-    "Trabalho as duas pontas: interfaces em Next.js e React na frente, APIs em Python/Flask e Node.js no back, MySQL e PostgreSQL no dado, e Linux/Nginx no deploy. A infraestrutura vai junto: Docker, Kubernetes, CI/CD e observabilidade para os sistemas não pararem.",
-    "Nos últimos anos o foco virou automação com IA — fluxos em n8n, agentes que integram sistemas e LLMs para decidir, resumir e executar. E, como software exposto precisa se defender, opero segurança de verdade: hardening, gestão de segredos, OWASP, LGPD e rotina de backup."
+    "No front-end, Next.js, React e TypeScript com componentes, estados de loading e erro, acessibilidade e PWA. No back-end, Flask, FastAPI e Node.js com APIs REST, contrato, validação, autenticação JWT, autorização, webhooks e integrações. No dado, MySQL, PostgreSQL e Redis com modelagem, índices e consultas que aguentam volume.",
+    "A infraestrutura vai junto: Docker e Kubernetes no empacotamento, GitHub Actions e CI/CD na entrega, Linux e Nginx na operação, healthchecks e observabilidade para o sistema não parar. Deploy repetível, rollback sem drama e ambiente reproduzível.",
+    "Segurança não é etapa final. Aplico JWT de acesso curto com refresh, bcrypt, rate limiting, CSP, HSTS, cookies HttpOnly/Secure/SameSite, TLS 1.2/1.3, OWASP Top 10, gestão de segredos, menor privilégio, LGPD, backup e auditoria. Estou ampliando a stack para mobile com Swift, SwiftUI e Xcode."
   ],
   "pillars": [
     {
       "index": "01",
       "title": "FULL STACK",
       "subtitle": "produto de ponta a ponta",
-      "description": "Do layout ao banco: interfaces em Next.js e React, APIs em Python e Node.js, modelagem e integração. Um responsável só, sem handoff quebrado.",
+      "description": "Do layout ao banco: interfaces em Next.js e React, APIs em Python e Node.js, autenticação, integrações e deploy. Um responsável só, sem handoff quebrado.",
       "tags": ["Next.js", "React", "Flask", "Node.js"]
     },
     {
       "index": "02",
-      "title": "IA & AUTOMAÇÃO",
-      "subtitle": "processo que roda sozinho",
-      "description": "Agentes, LLMs e n8n integrados aos sistemas da empresa. Atendimento, leitura de documentos e rotinas que deixam de ser trabalho manual.",
-      "tags": ["n8n", "Agentes", "LLMs", "RAG"]
+      "title": "FRONT-END",
+      "subtitle": "interface que aguenta produção",
+      "description": "TypeScript, componentes, estados de loading e erro, acessibilidade, responsividade e PWA. A tela é parte do contrato, não enfeite.",
+      "tags": ["TypeScript", "React", "Next.js", "PWA"]
     },
     {
       "index": "03",
-      "title": "DEVOPS & CLOUD",
-      "subtitle": "entrega com previsibilidade",
-      "description": "Docker e Kubernetes no empacotamento, CI/CD no GitHub Actions, Linux e Nginx na operação. Deploy repetível, rollback sem drama.",
-      "tags": ["Docker", "Kubernetes", "CI/CD", "Linux"]
+      "title": "BACKEND & APIS",
+      "subtitle": "serviço previsível",
+      "description": "APIs REST com contrato, validação, autenticação JWT, autorização, paginação, idempotência e integrações via webhook.",
+      "tags": ["Flask", "FastAPI", "Node.js", "REST"]
     },
     {
       "index": "04",
-      "title": "CIBERSEGURANÇA",
-      "subtitle": "sistema que se defende",
-      "description": "Hardening de servidor, OWASP Top 10, gestão de segredos, princípio do menor privilégio e conformidade com a LGPD.",
-      "tags": ["OWASP", "Hardening", "LGPD", "Segredos"]
+      "title": "IA & AUTOMAÇÃO",
+      "subtitle": "processo que roda sozinho",
+      "description": "Agentes, LLMs e n8n integrados aos sistemas. Atendimento, leitura de documentos, RAG e rotinas que deixam de ser manuais.",
+      "tags": ["n8n", "LLMs", "RAG", "MCP"]
     },
     {
       "index": "05",
+      "title": "DEVOPS & CLOUD",
+      "subtitle": "entrega com previsibilidade",
+      "description": "Docker e Kubernetes no empacotamento, CI/CD no GitHub Actions, Linux e Nginx na operação. Deploy repetível e rollback sem drama.",
+      "tags": ["Docker", "Kubernetes", "CI/CD", "Linux"]
+    },
+    {
+      "index": "06",
+      "title": "CIBERSEGURANÇA",
+      "subtitle": "sistema que se defende",
+      "description": "JWT access/refresh, bcrypt, rate limit, CSP, HSTS, TLS, OWASP Top 10, gestão de segredos, LGPD e backups.",
+      "tags": ["OWASP", "JWT", "CSP", "LGPD"]
+    },
+    {
+      "index": "07",
       "title": "DADOS & ML",
       "subtitle": "decisão com evidência",
       "description": "Modelagem relacional, ETL e análise com Pandas e Scikit-Learn. Métrica honesta, baseline comparado e limite do modelo explicado.",
       "tags": ["MySQL", "PostgreSQL", "Pandas", "Scikit-Learn"]
     },
     {
-      "index": "06",
-      "title": "SISTEMAS CRÍTICOS",
-      "subtitle": "software que não pode cair",
-      "description": "Sistemas municipais e corporativos com autenticação, integrações, backup e monitoramento. Disponibilidade é requisito, não sorte.",
-      "tags": ["Uptime", "Integrações", "Backup", "Observabilidade"]
+      "index": "08",
+      "title": "MOBILE · EM FORMAÇÃO",
+      "subtitle": "apps nativos com Swift",
+      "description": "Curso de desenvolvimento iOS: Swift, SwiftUI e Xcode. Aplicando o mesmo rigor de estado, contrato e teste do resto da stack.",
+      "tags": ["Swift", "SwiftUI", "Xcode", "iOS"]
     }
   ],
   "architecture": [
     {
       "layer": "EXPERIÊNCIA",
-      "items": ["Next.js", "React", "PWA", "Design System"]
+      "items": ["Next.js", "React", "TypeScript", "PWA", "Design System"]
+    },
+    {
+      "layer": "MOBILE · EM FORMAÇÃO",
+      "items": ["Swift", "SwiftUI", "Xcode", "iOS"]
     },
     {
       "layer": "APLICAÇÃO",
-      "items": ["Flask", "Node.js", "APIs REST", "Webhooks", "n8n"]
+      "items": ["Flask", "FastAPI", "Node.js", "APIs REST", "Webhooks", "n8n"]
     },
     {
       "layer": "DADOS",
-      "items": ["MySQL", "PostgreSQL", "Redis", "Pandas"]
+      "items": ["MySQL", "PostgreSQL", "Redis", "Modelagem", "Pandas"]
     },
     {
       "layer": "PLATAFORMA",
@@ -90,7 +109,29 @@
     },
     {
       "layer": "SEGURANÇA",
-      "items": ["OWASP", "Hardening", "Segredos", "LGPD", "Backups"]
+      "items": ["OWASP", "JWT", "TLS", "Hardening", "Segredos", "LGPD"]
+    }
+  ],
+  "security": [
+    {
+      "layer": "IDENTIDADE & SESSÃO",
+      "items": ["JWT access 15 min", "Refresh 7 dias", "bcrypt custo 12", "Rate limit", "Sessão suspeita"]
+    },
+    {
+      "layer": "APLICAÇÃO",
+      "items": ["Validação de entrada", "CSP restritiva", "X-Frame-Options DENY", "HSTS", "Cookies HttpOnly/Secure/SameSite"]
+    },
+    {
+      "layer": "API & DADOS",
+      "items": ["Autorização", "Erros saneados", "Segredos no vault", "Backup testado", "LGPD & retenção"]
+    },
+    {
+      "layer": "INFRAESTRUTURA",
+      "items": ["TLS 1.2/1.3", "Nginx como borda", "Hardening", "Menor privilégio", "Portas mínimas"]
+    },
+    {
+      "layer": "MONITORAMENTO",
+      "items": ["Logs de segurança", "Healthchecks", "Alertas", "Auditoria de acesso", "Resposta a incidente"]
     }
   ],
   "process": [
@@ -108,15 +149,19 @@
     },
     {
       "layer": "FRONT-END",
-      "items": ["Next.js", "React", "HTML/CSS", "Design System", "PWA"]
+      "items": ["Next.js", "React", "TypeScript", "HTML/CSS", "Design System", "PWA", "Acessibilidade"]
     },
     {
       "layer": "BACKEND",
-      "items": ["Flask", "Node.js", "APIs REST", "Autenticação", "Webhooks", "Integrações"]
+      "items": ["Flask", "FastAPI", "Node.js", "APIs REST", "OpenAPI/Swagger", "JWT", "Webhooks", "Integrações"]
+    },
+    {
+      "layer": "MOBILE · EM FORMAÇÃO",
+      "items": ["Swift", "SwiftUI", "Xcode", "iOS"]
     },
     {
       "layer": "DADOS & ML",
-      "items": ["MySQL", "PostgreSQL", "Redis", "Modelagem", "Pandas", "Scikit-Learn", "Matplotlib"]
+      "items": ["MySQL", "PostgreSQL", "Redis", "Modelagem", "Índices", "Pandas", "Scikit-Learn", "Matplotlib"]
     },
     {
       "layer": "IA & AUTOMAÇÃO",
@@ -124,17 +169,27 @@
     },
     {
       "layer": "DEVOPS & CLOUD",
-      "items": ["Docker", "Kubernetes", "GitHub Actions", "CI/CD", "Linux", "VPS", "Nginx", "systemd"]
+      "items": ["Docker", "Docker Compose", "Kubernetes", "GitHub Actions", "CI/CD", "Linux", "VPS", "Nginx", "systemd", "Healthchecks"]
     },
     {
       "layer": "SEGURANÇA",
-      "items": ["Cibersegurança", "OWASP Top 10", "Hardening", "Gestão de segredos", "LGPD", "Backups"]
+      "items": ["OWASP Top 10", "JWT", "bcrypt", "Rate limiting", "CSP", "HSTS", "TLS", "Hardening", "Segredos", "LGPD", "Backups", "Auditoria"]
     },
     {
-      "layer": "ENGENHARIA",
-      "items": ["Testes automatizados", "Code review", "Observabilidade", "Documentação", "Auditoria"]
+      "layer": "QUALIDADE",
+      "items": ["pytest", "node:test", "Ruff", "Testes automatizados", "Code review", "Observabilidade", "Documentação"]
+    },
+    {
+      "layer": "PUBLICAÇÃO",
+      "items": ["PyPI · Trusted Publishing", "npm · provenance", "Versionamento semântico", "CHANGELOG", "Auditoria de repositório"]
     }
   ],
+  "studying": {
+    "title": "Apps iOS com Swift",
+    "subtitle": "curso em andamento",
+    "note": "Do modelo de estado ao app publicado: mesma disciplina de contrato, teste e revisão do resto da stack.",
+    "items": ["Swift", "SwiftUI", "Xcode", "iOS"]
+  },
   "projects": [
     {
       "slug": "actus-api",
@@ -191,10 +246,50 @@
       "index": "06",
       "title": "Qualidade",
       "subtitle": "aplicação web",
-      "description": "Gestão de qualidade e armazenamento de peças: cadastro, inspeção e painel de relatório por motivo de reprovação, com autenticação e MySQL por trás.",
-      "tags": ["Flask", "MySQL", "Web"],
+      "description": "Gestão de qualidade e armazenamento de peças: cadastro, inspeção e relatório por motivo de reprovação, com JWT, bcrypt, CSP e MySQL por trás.",
+      "tags": ["Flask", "MySQL", "Segurança"],
       "status": "concluído",
       "url": "https://github.com/diegobelarmino/trabalho-unifecaf"
+    },
+    {
+      "slug": "ml-aluguel",
+      "index": "07",
+      "title": "Aluguel",
+      "subtitle": "regressão múltipla",
+      "description": "Predição de aluguel com regressão linear múltipla: coeficientes com intervalo de confiança, distância de Cook e diagnóstico de resíduos.",
+      "tags": ["Regressão", "Statsmodels", "Python"],
+      "status": "concluído",
+      "url": "https://github.com/diegobelarmino/ml-aluguel"
+    },
+    {
+      "slug": "ml-irrigacao",
+      "index": "08",
+      "title": "Irrigação",
+      "subtitle": "regressão e resíduos",
+      "description": "Pipeline agrícola com EDA, correlação, regressão linear, inferência estatística e intervalo de previsão — incluindo quando o teste não se aplica.",
+      "tags": ["Regressão", "Estatística", "Python"],
+      "status": "concluído",
+      "url": "https://github.com/diegobelarmino/ml-irrigacao"
+    },
+    {
+      "slug": "regressao-polinomial-vendas",
+      "index": "09",
+      "title": "Receita",
+      "subtitle": "API, Streamlit e Docker",
+      "description": "Regressão polinomial com diagnóstico de sinal, comparação de graus e entrega como API FastAPI + Streamlit em Docker Compose com healthcheck.",
+      "tags": ["FastAPI", "Streamlit", "Docker"],
+      "status": "concluído",
+      "url": "https://github.com/diegobelarmino/regressao-polinomial-vendas"
+    },
+    {
+      "slug": "estatistica-para-devs",
+      "index": "10",
+      "title": "Estatística",
+      "subtitle": "Pandas e Matplotlib",
+      "description": "Tratamento de faturamento com Pandas e visualizações em Matplotlib: média, gráfico de barras e série temporal, em script e notebook executado.",
+      "tags": ["Pandas", "Matplotlib", "Python"],
+      "status": "concluído",
+      "url": "https://github.com/diegobelarmino/estatistica-para-devs"
     }
   ],
   "certifications": [
