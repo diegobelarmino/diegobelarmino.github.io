@@ -12,9 +12,9 @@
   ],
   "roles": [
     "construo automações com agentes de IA",
+    "desenvolvo full stack com Next.js e Python",
     "administro VPS Linux do banco ao Nginx",
-    "desenho APIs, bancos e integrações",
-    "entrego software para o setor público"
+    "integro LLMs em fluxos de n8n"
   ],
   "stats": [
     { "value": 10, "suffix": "+", "label": "anos de código" },
@@ -23,14 +23,18 @@
     { "value": 1, "suffix": "", "label": "empresa fundada" }
   ],
   "about": [
-    "Desenvolvedor e analista de sistemas com mais de 10 anos de código em produção. Hoje atuo na área de Tecnologia da Informação da Prefeitura Municipal de Catanduva e sou fundador da Actus Sistemas, onde entrego software sob medida para organizações públicas e privadas.",
-    "Meu território é a stack que resolve problema de verdade: Python e Flask no backend, MySQL no dado, Linux e VPS no deploy. Nos últimos anos somei automação de processos com n8n e agentes de IA — sistemas que integram, decidem e reduzem trabalho manual.",
-    "Aprendi a operar a coisa inteira: modelar o dado, escrever a aplicação, subir o servidor e manter de pé."
+    "Desenvolvedor full stack e analista de sistemas com mais de 10 anos de código em produção. Atuo na área de Tecnologia da Informação da Prefeitura Municipal de Catanduva e sou fundador da Actus Sistemas, onde entrego software sob medida para organizações públicas e privadas.",
+    "Trabalho as duas pontas: interfaces em Next.js e React na frente, APIs em Python/Flask e Node.js no back, MySQL no dado e Linux/VPS no deploy.",
+    "Nos últimos anos o foco virou automação com IA: fluxos em n8n, agentes que integram sistemas e LLMs para decidir, resumir e executar — do atendimento no WhatsApp à leitura de documentos. Também opero segurança e infraestrutura, porque automação sem servidor estável não fica de pé."
   ],
   "stack": [
     {
       "layer": "FUNDAÇÃO",
       "items": ["Python", "TypeScript", "Node.js", "SQL", "Git"]
+    },
+    {
+      "layer": "FRONT-END",
+      "items": ["Next.js", "React", "HTML/CSS", "Design System"]
     },
     {
       "layer": "BACKEND",
@@ -41,16 +45,12 @@
       "items": ["MySQL", "Modelagem", "Pandas", "Matplotlib"]
     },
     {
-      "layer": "INFRA & DEVOPS",
-      "items": ["Linux", "VPS", "Nginx", "Deploy", "GitHub Actions"]
-    },
-    {
       "layer": "IA & AUTOMAÇÃO",
-      "items": ["n8n", "Agentes de IA", "Azure AI", "Workflows"]
+      "items": ["n8n", "Agentes de IA", "LLMs", "Azure AI", "Workflows"]
     },
     {
-      "layer": "FRONT-END",
-      "items": ["Next.js", "React", "HTML/CSS", "Design System"]
+      "layer": "INFRA & SEGURANÇA",
+      "items": ["Linux", "VPS", "Nginx", "Deploy", "GitHub Actions", "Cibersegurança"]
     }
   ],
   "projects": [

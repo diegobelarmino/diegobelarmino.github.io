@@ -37,12 +37,17 @@
     <a href="#certificacoes">certificações</a>
     <a href="#contato" class="nav-cta">contato</a>
   </nav>
+  <button class="motion" id="motion" type="button" aria-pressed="false" title="Alternar animações">
+    <span class="motion-dot" aria-hidden="true"></span>
+    <span class="motion-label">motion</span>
+  </button>
 </header>
 
 <main id="main">
 
   <!-- ───────────────────────── HERO ───────────────────────── -->
   <section class="hero" id="hero">
+    <canvas class="rain" id="rain" aria-hidden="true"></canvas>
     <div class="hero-copy">
       <p class="kicker mono reveal">[[01_00_BEM_VINDO]]</p>
 
@@ -78,8 +83,8 @@
 diego belarmino
 
 <span class="t-cmd">$ cat stack.txt</span>
-python · flask · mysql
-linux · vps · nginx · n8n
+next.js · react · python
+flask · mysql · n8n · llms
 
 <span class="t-cmd">$ systemctl status atuacao</span>
 <span class="t-ok">●</span> prefeitura de catanduva   <span class="t-ok">active</span>
@@ -92,8 +97,8 @@ linux · vps · nginx · n8n
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>python <b>·</b> flask <b>·</b> mysql <b>·</b> linux <b>·</b> nginx <b>·</b> vps <b>·</b> n8n <b>·</b> agentes de ia <b>·</b> next.js <b>·</b> github actions <b>·</b></span>
-      <span>python <b>·</b> flask <b>·</b> mysql <b>·</b> linux <b>·</b> nginx <b>·</b> vps <b>·</b> n8n <b>·</b> agentes de ia <b>·</b> next.js <b>·</b> github actions <b>·</b></span>
+      <span><i>$</i> python -m flask run <b>·</b> <i>$</i> mysql -u root -p <b>·</b> <i>$</i> nginx -s reload <b>·</b> <i>$</i> systemctl restart actus <b>·</b> <i>$</i> n8n start <b>·</b> <i>$</i> git push origin main <b>·</b> </span>
+      <span><i>$</i> python -m flask run <b>·</b> <i>$</i> mysql -u root -p <b>·</b> <i>$</i> nginx -s reload <b>·</b> <i>$</i> systemctl restart actus <b>·</b> <i>$</i> n8n start <b>·</b> <i>$</i> git push origin main <b>·</b> </span>
     </div>
   </div>
 
@@ -106,9 +111,9 @@ linux · vps · nginx · n8n
 
     <div class="about-grid">
       <div class="about-text">
-        <p class="reveal">Desenvolvedor e analista de sistemas com mais de 10 anos de código em produção. Hoje atuo na área de Tecnologia da Informação da <strong>Prefeitura Municipal de Catanduva</strong> e sou fundador da <strong>Actus Sistemas</strong>, onde entrego software sob medida para organizações públicas e privadas.</p>
-        <p class="reveal" style="--d:80ms">Meu território é a stack que resolve problema de verdade: <strong>Python e Flask</strong> no backend, <strong>MySQL</strong> no dado, <strong>Linux e VPS</strong> no deploy. Nos últimos anos somei automação de processos com <strong>n8n</strong> e <strong>agentes de IA</strong> — sistemas que integram, decidem e reduzem trabalho manual.</p>
-        <p class="reveal" style="--d:160ms">Aprendi a operar a coisa inteira: modelar o dado, escrever a aplicação, subir o servidor e manter de pé.</p>
+        <p class="reveal">Desenvolvedor full stack e analista de sistemas com mais de 10 anos de código em produção. Atuo na área de Tecnologia da Informação da <strong>Prefeitura Municipal de Catanduva</strong> e sou fundador da <strong>Actus Sistemas</strong>, onde entrego software sob medida para organizações públicas e privadas.</p>
+        <p class="reveal" style="--d:80ms">Trabalho as duas pontas: interfaces em <strong>Next.js e React</strong> na frente, <strong>APIs em Python/Flask e Node.js</strong> no back, <strong>MySQL</strong> no dado e <strong>Linux/VPS</strong> no deploy.</p>
+        <p class="reveal" style="--d:160ms">Nos últimos anos o foco virou <strong>automação com IA</strong>: fluxos em <strong>n8n</strong>, <strong>agentes</strong> que integram sistemas e <strong>LLMs</strong> para decidir, resumir e executar — do atendimento no WhatsApp à leitura de documentos. Também opero <strong>segurança e infraestrutura</strong>, porque automação sem servidor estável não fica de pé.</p>
       </div>
 
       <ul class="stats" aria-label="Números">
@@ -148,6 +153,10 @@ linux · vps · nginx · n8n
         <span class="td-items">Python · TypeScript · Node.js · SQL · Git</span>
       </div>
       <div class="tr">
+        <span class="td-layer mono">FRONT-END</span>
+        <span class="td-items">Next.js · React · HTML/CSS · Design System</span>
+      </div>
+      <div class="tr">
         <span class="td-layer mono">BACKEND</span>
         <span class="td-items">Flask · APIs REST · Autenticação · Integrações</span>
       </div>
@@ -156,16 +165,12 @@ linux · vps · nginx · n8n
         <span class="td-items">MySQL · Modelagem · Pandas · Matplotlib</span>
       </div>
       <div class="tr">
-        <span class="td-layer mono">INFRA &amp; DEVOPS</span>
-        <span class="td-items">Linux · VPS · Nginx · Deploy · GitHub Actions</span>
-      </div>
-      <div class="tr">
         <span class="td-layer mono">IA &amp; AUTOMAÇÃO</span>
-        <span class="td-items">n8n · Agentes de IA · Azure AI · Workflows</span>
+        <span class="td-items">n8n · Agentes de IA · LLMs · Azure AI · Workflows</span>
       </div>
       <div class="tr">
-        <span class="td-layer mono">FRONT-END</span>
-        <span class="td-items">Next.js · React · HTML/CSS · Design System</span>
+        <span class="td-layer mono">INFRA &amp; SEGURANÇA</span>
+        <span class="td-items">Linux · VPS · Nginx · Deploy · GitHub Actions · Cibersegurança</span>
       </div>
     </div>
   </section>

@@ -1,6 +1,7 @@
 /* ============================================================
    main.js — interações
-   Sem dependências. Respeita prefers-reduced-motion.
+   Sem dependências. Respeita prefers-reduced-motion e oferece
+   um botão para ligar/desligar as animações.
    ============================================================ */
 
 /* Preencha um dos dois abaixo para o formulário enviar direto.
@@ -11,8 +12,23 @@ const CONTACT_WHATSAPP = ""; // formato internacional, só dígitos
 (() => {
   "use strict";
 
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const fine = window.matchMedia("(pointer: fine)").matches;
+
+  /* Movimento ligado por padrão para quem não pediu redução.
+     O botão "motion" guarda a escolha em localStorage. */
+  const storage = (() => {
+    try {
+      return window.localStorage;
+    } catch {
+      return null;
+    }
+  })();
+
+  const saved = storage ? storage.getItem("motion") : null;
+  const motion = saved ? saved === "on" : !prefersReduced;
+
+  document.documentElement.dataset.motion = motion ? "on" : "off";
 
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -20,6 +36,21 @@ const CONTACT_WHATSAPP = ""; // formato internacional, só dígitos
   /* ── ano no rodapé ─────────────────────────────────────── */
   const year = $("#year");
   if (year) year.textContent = String(new Date().getFullYear());
+
+  /* ── botão de animação ─────────────────────────────────── */
+  const motionBtn = $("#motion");
+  if (motionBtn) {
+    motionBtn.setAttribute("aria-pressed", String(motion));
+    motionBtn.setAttribute(
+      "aria-label",
+      motion ? "Desativar animações" : "Ativar animações"
+    );
+
+    motionBtn.addEventListener("click", () => {
+      if (storage) storage.setItem("motion", motion ? "off" : "on");
+      window.location.reload();
+    });
+  }
 
   /* ── topbar + barra de progresso ───────────────────────── */
   const topbar = $("#topbar");
@@ -47,7 +78,7 @@ const CONTACT_WHATSAPP = ""; // formato internacional, só dígitos
   /* ── reveal no scroll ──────────────────────────────────── */
   const reveals = $$(".reveal");
 
-  if (reduce || !("IntersectionObserver" in window)) {
+  if (!motion || !("IntersectionObserver" in window)) {
     reveals.forEach((el) => el.classList.add("in"));
   } else {
     const io = new IntersectionObserver(
@@ -88,13 +119,13 @@ const CONTACT_WHATSAPP = ""; // formato internacional, só dígitos
   const typed = $("#typed");
   const phrases = [
     "construo automações com agentes de IA",
+    "desenvolvo full stack com Next.js e Python",
     "administro VPS Linux do banco ao Nginx",
-    "desenho APIs, bancos e integrações",
-    "entrego software para o setor público",
+    "integro LLMs em fluxos de n8n",
   ];
 
   if (typed) {
-    if (reduce) {
+    if (!motion) {
       typed.textContent = phrases[0];
     } else {
       let phrase = 0;
@@ -131,7 +162,7 @@ const CONTACT_WHATSAPP = ""; // formato internacional, só dígitos
     const target = Number(el.dataset.count) || 0;
     const suffix = el.dataset.suffix || "";
 
-    if (reduce) {
+    if (!motion) {
       el.textContent = target + suffix;
       return;
     }
@@ -166,7 +197,7 @@ const CONTACT_WHATSAPP = ""; // formato internacional, só dígitos
   }
 
   /* ── tilt 3D nos cards ─────────────────────────────────── */
-  if (fine && !reduce) {
+  if (fine && motion) {
     $$("[data-tilt]").forEach((el) => {
       const max = Number(el.dataset.tilt) || 6;
 
@@ -184,6 +215,120 @@ const CONTACT_WHATSAPP = ""; // formato internacional, só dígitos
         el.style.transform = "";
       });
     });
+  }
+
+  /* ── brilho que segue o cursor no hero ────────────────── */
+  const hero = $(".hero");
+
+  if (hero && fine && motion) {
+    let queued = false;
+    let px = 0;
+    let py = 0;
+
+    hero.addEventListener("pointermove", (e) => {
+      px = e.clientX;
+      py = e.clientY;
+      if (queued) return;
+      queued = true;
+
+      requestAnimationFrame(() => {
+        const box = hero.getBoundingClientRect();
+        hero.style.setProperty("--mx", ((px - box.left) / box.width) * 100 + "%");
+        hero.style.setProperty("--my", ((py - box.top) / box.height) * 100 + "%");
+        queued = false;
+      });
+    });
+  }
+
+  /* ── chuva de código no hero ──────────────────────────── */
+  const canvas = $("#rain");
+
+  if (canvas && motion) {
+    const ctx = canvas.getContext("2d");
+    const glyphs = "01<>{}[]()=/\\+*#$%&|_~^;:.";
+    const gap = 18;
+    const trail = 9;
+
+    let cols = [];
+    let w = 0;
+    let h = 0;
+    let visible = true;
+    let last = 0;
+
+    const size = () => {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const box = canvas.parentElement.getBoundingClientRect();
+
+      w = Math.max(1, Math.floor(box.width));
+      h = Math.max(1, Math.floor(box.height));
+
+      canvas.width = Math.floor(w * dpr);
+      canvas.height = Math.floor(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const n = Math.ceil(w / gap);
+      cols = Array.from({ length: n }, (_, i) => ({
+        x: i * gap,
+        y: Math.random() * h,
+        speed: 0.5 + Math.random() * 1.2,
+        chars: Array.from({ length: trail }, () =>
+          glyphs[(Math.random() * glyphs.length) | 0]
+        ),
+        bright: Math.random() > 0.82,
+      }));
+    };
+
+    const frame = (now) => {
+      if (!visible || document.hidden || now - last < 45) {
+        requestAnimationFrame(frame);
+        return;
+      }
+      last = now;
+
+      ctx.clearRect(0, 0, w, h);
+      ctx.font = '12px "JetBrains Mono", monospace';
+
+      for (const col of cols) {
+        col.y += col.speed * 2.2;
+        if (col.y - trail * 15 > h) {
+          col.y = -Math.random() * 120;
+          col.speed = 0.5 + Math.random() * 1.2;
+          col.bright = Math.random() > 0.82;
+        }
+
+        for (let i = 0; i < trail; i++) {
+          const y = col.y - i * 15;
+          if (y < -20 || y > h + 20) continue;
+
+          const alpha = (1 - i / trail) * (col.bright ? 0.5 : 0.26);
+          ctx.fillStyle = col.bright
+            ? `rgba(200, 247, 81, ${alpha})`
+            : `rgba(120, 190, 120, ${alpha})`;
+          ctx.fillText(col.chars[i], col.x, y);
+        }
+      }
+
+      requestAnimationFrame(frame);
+    };
+
+    size();
+
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(
+        (entries) => {
+          visible = entries[0].isIntersecting;
+        },
+        { threshold: 0 }
+      ).observe(canvas);
+    }
+
+    let resizeTimer;
+    window.addEventListener("resize", () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(size, 200);
+    });
+
+    requestAnimationFrame(frame);
   }
 
   /* ── formulário de contato ─────────────────────────────── */
@@ -235,7 +380,7 @@ const CONTACT_WHATSAPP = ""; // formato internacional, só dígitos
   }
 
   /* ── suaviza o scroll quando o navegador não suporta ───── */
-  if (reduce) {
+  if (!motion) {
     document.documentElement.style.scrollBehavior = "auto";
   }
 })();
